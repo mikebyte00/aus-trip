@@ -50,6 +50,27 @@ function style(areas) {
   return s;
 }
 
+// Tile bytes stay in memory once fetched, so tiles fetched ahead are there on arrival.
+// ponytail: never evicted; bounded by the archives' total size (~36 MB), add eviction if phones struggle.
+function keptSource(url) {
+  const inner = new pmtiles.FetchSource(url), kept = new Map();
+  return {
+    getKey: () => url,
+    getBytes(offset, length, signal, etag) {
+      const k = `${offset}:${length}`;
+      if (!kept.has(k)) kept.set(k, inner.getBytes(offset, length, signal, etag).catch((e) => { kept.delete(k); throw e; }));
+      // A copy each time: MapLibre hands the bytes to a worker, which detaches them.
+      return kept.get(k).then((r) => ({ ...r, data: r.data.slice(0) }));
+    },
+  };
+}
+
+// Web Mercator tile holding a point.
+const tileAt = (lng, lat, z) => {
+  const n = 2 ** z, r = (lat * Math.PI) / 180;
+  return [Math.floor(((lng + 180) / 360) * n), Math.floor(((1 - Math.asinh(Math.tan(r)) / Math.PI) / 2) * n)];
+};
+
 function getCss(name, fallback) {
   return getComputedStyle(document.documentElement).getPropertyValue(name).trim() || fallback;
 }
@@ -69,6 +90,17 @@ export async function createMap(el, trip, areas) {
   });
 
   const built = await builtAreas(areas);
+  const archives = built.map((a) => {
+    const p = new pmtiles.PMTiles(keptSource(`${base}${a.file}`));
+    protocol.add(p);
+    return [a, p];
+  });
+  // Where each day's camera lands, as flyToDay frames it.
+  const target = (day) => {
+    const s = stays.get(day.stay);
+    if (s) return { center: [s.lng, s.lat], zoom: 12.5 };
+    return day.at ? { center: day.at, zoom: 11 } : null;
+  };
   const map = new maplibregl.Map({
     container: el,
     style: style(built),
@@ -125,21 +157,43 @@ export async function createMap(el, trip, areas) {
       paint: { 'line-color': green, 'line-width': 4, 'line-dasharray': [0, 2] } });
   });
 
+  // Once the first view has drawn, quietly fetch the tiles around every day's landing spot
+  // (3x3 at the landing zoom, plus one tile at each of the two zooms above it), so long flights land on a drawn map.
+  const jobs = new Map();
+  for (const day of trip.days) {
+    const t = target(day);
+    if (!t) continue;
+    const [lng, lat] = t.center;
+    for (const [a, p] of archives) {
+      const [x0, y0, x1, y1] = a.bbox;
+      if (lng < x0 - 0.2 || lng > x1 + 0.2 || lat < y0 - 0.2 || lat > y1 + 0.2) continue;
+      const top = Math.min(Math.floor(t.zoom), a.maxzoom);
+      for (let z = top; z >= Math.max(top - 2, a.minzoom); z--) {
+        // The overview is zoomed far past its own tiles there: one tile covers the view.
+        const [x, y] = tileAt(lng, lat, z), r = z === top && a.minzoom > 0 ? 1 : 0;
+        for (let dx = -r; dx <= r; dx++) for (let dy = -r; dy <= r; dy++) {
+          jobs.set(`${a.id}/${z}/${x + dx}/${y + dy}`, () => p.getZxy(z, x + dx, y + dy));
+        }
+      }
+    }
+  }
+  const queue = [...jobs.values()];
+  const worker = async () => { while (queue.length) await queue.shift()().catch(() => {}); };
+  map.once('idle', () => { for (let i = 0; i < 4; i++) worker(); });
+
   return {
     map,
     flyToDay(day) {
       current = day;
       map.getSource('legs')?.setData(legs(day));
       for (const [id, b] of pins) b.classList.toggle('on', id === day.stay);
-      const s = stays.get(day.stay);
-      const center = s ? [s.lng, s.lat] : day.at;
-      if (!center) {
+      const t = target(day);
+      if (!t) {
         map.fitBounds(OVERVIEW, { padding: 40, animate: !reduced(), duration: 2200 });
         return;
       }
-      const target = { center, zoom: s ? 12.5 : 11 };
-      if (reduced()) map.jumpTo(target);
-      else map.flyTo({ ...target, duration: 2200, essential: false });
+      if (reduced()) map.jumpTo(t);
+      else map.flyTo({ ...t, duration: 2200, essential: false });
     },
     onPinTap(cb) { tapCb = cb; },
     restyle() { map.setStyle(style(built), { diff: false }); },
