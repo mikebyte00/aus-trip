@@ -1,0 +1,361 @@
+{
+  "flights": {
+    "out": {
+      "number": "?",
+      "from": "Heathrow",
+      "fromTerminal": "?",
+      "departs": "2026-12-18 ?",
+      "to": "Singapore Changi",
+      "toTerminal": "?",
+      "arrives": "2026-12-19 16:00"
+    },
+    "sinPer": {
+      "number": "?",
+      "from": "Singapore Changi",
+      "fromTerminal": "?",
+      "departs": "2026-12-22 ?",
+      "to": "Perth",
+      "toTerminal": "?",
+      "arrives": "2026-12-22 16:30"
+    },
+    "perSyd": {
+      "number": "?",
+      "from": "Perth",
+      "fromTerminal": "?",
+      "departs": "2026-12-27 22:55",
+      "to": "Sydney",
+      "toTerminal": "?",
+      "arrives": "2026-12-28 06:10"
+    },
+    "sydSin": {
+      "number": "?",
+      "from": "Sydney",
+      "fromTerminal": "?",
+      "departs": "2027-01-01 11:40",
+      "to": "Singapore Changi",
+      "toTerminal": "?",
+      "arrives": "2027-01-01 17:00"
+    },
+    "sinLhr": {
+      "number": "?",
+      "from": "Singapore Changi",
+      "fromTerminal": "?",
+      "departs": "2027-01-01 23:15",
+      "to": "Heathrow",
+      "toTerminal": "?",
+      "arrives": "2027-01-02 05:55"
+    }
+  },
+  "stays": [
+    {
+      "id": "sg",
+      "name": "?",
+      "area": "Singapore",
+      "address": "?",
+      "lat": 1.2906,
+      "lng": 103.8465,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Clarke+Quay+Singapore"
+    },
+    {
+      "id": "freo",
+      "name": "?",
+      "area": "Fremantle",
+      "address": "?",
+      "lat": -32.0547,
+      "lng": 115.7466,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fremantle+WA"
+    },
+    {
+      "id": "rotto",
+      "name": "?",
+      "area": "Rottnest Island",
+      "address": "?",
+      "lat": -31.9970,
+      "lng": 115.5410,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Thomson+Bay+Rottnest+Island"
+    },
+    {
+      "id": "sydcbd",
+      "name": "?",
+      "area": "Sydney CBD",
+      "address": "?",
+      "lat": -33.8611,
+      "lng": 151.2108,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Circular+Quay+Sydney"
+    },
+    {
+      "id": "eagleview",
+      "name": "Eagle View Escape",
+      "area": "Blue Mountains",
+      "address": "?",
+      "lat": -33.5780,
+      "lng": 150.2100,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Eagle+View+Escape+Blue+Mountains"
+    },
+    {
+      "id": "bondi",
+      "name": "?",
+      "area": "Bondi Beach",
+      "address": "?",
+      "lat": -33.8915,
+      "lng": 151.2767,
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bondi+Beach+Sydney"
+    }
+  ],
+  "days": [
+    {
+      "date": "2026-12-19",
+      "region": "Singapore",
+      "tz": "Asia/Singapore",
+      "title": "Land in Singapore, dinner at Clarke Quay",
+      "start": "Flight from London",
+      "stay": "sg",
+      "breakfast": "Plane",
+      "dinner": "Clarke Quay",
+      "items": [
+        { "time": "16:00", "text": "Land at Singapore Changi", "kind": "travel" },
+        { "text": "Into the city and check in", "kind": "travel" },
+        { "time": "19:00", "text": "Dinner along the river at Clarke Quay", "kind": "meal" }
+      ],
+      "notes": []
+    },
+    {
+      "date": "2026-12-20",
+      "region": "Singapore",
+      "tz": "Asia/Singapore",
+      "title": "Marina Bay and Gardens by the Bay",
+      "brief": "A Marina Bay loop: the Merlion, Marina Bay Sands and the Helix Bridge, lunch at Lau Pa Sat, the afternoon in Gardens by the Bay, then the Supertree light show.",
+      "start": "Singapore",
+      "stay": "sg",
+      "breakfast": "?",
+      "dinner": "Marina Bay waterfront",
+      "items": [
+        { "time": "09:00", "text": "Merlion Park", "kind": "activity" },
+        { "time": "10:00", "text": "Marina Bay Sands and the Helix Bridge", "kind": "activity" },
+        { "time": "12:00", "text": "Lunch at Lau Pa Sat hawker centre", "kind": "meal" },
+        { "time": "13:30", "text": "Gardens by the Bay", "kind": "activity" },
+        { "time": "19:45", "text": "Garden Rhapsody light show at the Supertree Grove", "kind": "activity" },
+        { "time": "20:30", "text": "Dinner and drinks on the Marina Bay waterfront", "kind": "meal" }
+      ],
+      "notes": []
+    },
+    {
+      "date": "2026-12-21",
+      "region": "Singapore",
+      "tz": "Asia/Singapore",
+      "title": "Little India, Kampong Glam, Chinatown, Sentosa",
+      "start": "Singapore",
+      "stay": "sg",
+      "breakfast": "?",
+      "dinner": "?",
+      "items": [
+        { "time": "09:00", "text": "Little India", "kind": "activity" },
+        { "time": "11:30", "text": "Kampong Glam and Haji Lane", "kind": "activity" },
+        { "time": "13:00", "text": "Lunch", "kind": "meal" },
+        { "time": "14:30", "text": "Chinatown", "kind": "activity" },
+        { "time": "16:30", "text": "Sentosa Island", "kind": "activity" },
+        { "time": "19:00", "text": "Dinner", "kind": "meal" }
+      ],
+      "notes": []
+    },
+    {
+      "date": "2026-12-22",
+      "region": "Fremantle",
+      "tz": "Australia/Perth",
+      "title": "Fly to Perth, evening in Fremantle",
+      "start": "Singapore",
+      "stay": "freo",
+      "breakfast": "?",
+      "dinner": "Fremantle",
+      "items": [
+        { "text": "TODO: flight time from Singapore", "kind": "travel" },
+        { "time": "16:30", "text": "Land in Perth, travel to Fremantle", "kind": "travel" },
+        { "time": "19:00", "text": "Dinner in Fremantle", "kind": "meal" }
+      ],
+      "notes": ["Perth is on the same clock as Singapore (UTC+8)."]
+    },
+    {
+      "date": "2026-12-23",
+      "region": "Rottnest Island",
+      "tz": "Australia/Perth",
+      "title": "Ferry to Rottnest and bikes round the island",
+      "start": "Fremantle",
+      "stay": "rotto",
+      "breakfast": "?",
+      "dinner": "?",
+      "items": [
+        { "time": "08:30", "text": "Ferry from Fremantle to Rottnest", "kind": "travel" },
+        { "time": "09:30", "text": "Check in to the hotel", "kind": "travel" },
+        { "time": "10:00", "text": "Hire bikes", "kind": "activity" }
+      ],
+      "notes": ["No cars on the island: everything is by bike, bus or on foot.", "Quokkas are wild: no touching, no feeding."]
+    },
+    {
+      "date": "2026-12-24",
+      "region": "Rottnest Island",
+      "tz": "Australia/Perth",
+      "title": "Christmas Eve on Rottnest, back to Fremantle",
+      "start": "Rottnest Island",
+      "stay": "freo",
+      "breakfast": "?",
+      "dinner": "?",
+      "items": [
+        { "text": "Last morning on the island", "kind": "activity" },
+        { "time": "16:30", "text": "Ferry back to Fremantle", "kind": "travel" },
+        { "time": "17:30", "text": "Shop for Christmas Day drinks and food", "kind": "todo" }
+      ],
+      "notes": ["Most shops shut on Christmas Day, so this is the last chance to stock up.", "TODO: where you sleep 24–26 Dec isn't in the plan yet; the pin is on Fremantle."]
+    },
+    {
+      "date": "2026-12-25",
+      "region": "Perth",
+      "tz": "Australia/Perth",
+      "title": "Christmas Day: mimosas on Cottesloe beach",
+      "start": "Fremantle",
+      "stay": "freo",
+      "breakfast": "Mimosas on the beach",
+      "dinner": "Orphans' Christmas",
+      "items": [
+        { "text": "Mimosas on Cottesloe beach", "kind": "activity" },
+        { "text": "Orphans' Christmas", "kind": "meal" }
+      ],
+      "notes": []
+    },
+    {
+      "date": "2026-12-26",
+      "region": "Perth",
+      "tz": "Australia/Perth",
+      "title": "Swan Valley wine tour, then Elizabeth Quay",
+      "start": "Fremantle",
+      "stay": "freo",
+      "breakfast": "?",
+      "dinner": "Elizabeth Quay",
+      "items": [
+        { "time": "10:00", "text": "Wine tour in the Swan Valley", "kind": "activity" },
+        { "time": "17:00", "text": "Dinner and drinks at Elizabeth Quay", "kind": "meal" }
+      ],
+      "notes": []
+    },
+    {
+      "date": "2026-12-27",
+      "region": "Perth",
+      "tz": "Australia/Perth",
+      "title": "Kings Park, Caversham, night flight to Sydney",
+      "start": "Fremantle",
+      "stay": null,
+      "flight": "perSyd",
+      "at": [115.8400, -31.9550],
+      "breakfast": "Bayside Kitchen",
+      "dinner": "?",
+      "items": [
+        { "time": "09:00", "text": "Kings Park walkway, the Blue Boat House, breakfast at Bayside Kitchen", "kind": "activity" },
+        { "time": "12:00", "text": "Caversham Wildlife Park", "kind": "activity" },
+        { "time": "22:55", "text": "Flight Perth to Sydney (lands 06:10 Sydney time)", "kind": "travel" }
+      ],
+      "notes": ["Sydney is 3 hours ahead of Perth in December (UTC+11)."]
+    },
+    {
+      "date": "2026-12-28",
+      "region": "Sydney",
+      "tz": "Australia/Sydney",
+      "title": "Opera House, Harbour Bridge, ferry to Manly",
+      "start": "Overnight flight",
+      "stay": "sydcbd",
+      "breakfast": "?",
+      "dinner": "The Rocks or Darling Harbour",
+      "items": [
+        { "time": "06:10", "text": "Land at Sydney Airport", "kind": "travel" },
+        { "time": "10:00", "text": "Check in to the hotel", "kind": "travel" },
+        { "time": "10:30", "text": "The Opera House and Sydney Harbour Bridge", "kind": "activity" },
+        { "time": "12:00", "text": "Ferry from Circular Quay to Manly beach", "kind": "travel" },
+        { "time": "19:00", "text": "Dinner and drinks at The Rocks or Darling Harbour", "kind": "meal" }
+      ],
+      "notes": []
+    },
+    {
+      "date": "2026-12-29",
+      "region": "Blue Mountains",
+      "tz": "Australia/Sydney",
+      "title": "Botanic Garden, then drive to the Blue Mountains",
+      "start": "Sydney CBD",
+      "stay": "eagleview",
+      "breakfast": "?",
+      "dinner": "?",
+      "items": [
+        { "time": "08:00", "text": "Walk through the Royal Botanic Garden; pick up the hire car at the Sydney Harbour Marriott, Circular Quay", "kind": "travel" },
+        { "time": "09:00", "text": "Drive to the Blue Mountains, to Eagle View Escape", "kind": "travel" }
+      ],
+      "notes": ["Check the Eagle View Escape pin and check-in time; the location is approximate."]
+    },
+    {
+      "date": "2026-12-30",
+      "region": "Bondi",
+      "tz": "Australia/Sydney",
+      "title": "Back to Sydney, Bondi to Coogee coastal walk",
+      "start": "Blue Mountains",
+      "stay": "bondi",
+      "breakfast": "?",
+      "dinner": "With Mary",
+      "items": [
+        { "time": "06:00", "text": "Drive from the Blue Mountains to Sydney", "kind": "travel" },
+        { "time": "09:00", "text": "Drop the car at the Sydney Harbour Marriott, Circular Quay", "kind": "travel" },
+        { "time": "10:00", "text": "333 bus to Bondi Beach", "kind": "travel" },
+        { "time": "12:00", "text": "Check in to the hotel", "kind": "travel" },
+        { "time": "13:00", "text": "Bondi to Coogee coastal walk", "kind": "activity" },
+        { "time": "19:00", "text": "Dinner and drinks with Mary", "kind": "meal" }
+      ],
+      "notes": ["Tap on and off the bus with a contactless card or phone."]
+    },
+    {
+      "date": "2026-12-31",
+      "region": "Sydney",
+      "tz": "Australia/Sydney",
+      "title": "New Year's Eve fireworks on the harbour",
+      "start": "Bondi",
+      "stay": "sydcbd",
+      "breakfast": "Bondi, after a sunrise swim",
+      "dinner": "Picnic at the fireworks",
+      "items": [
+        { "time": "06:00", "text": "Sunrise swim with Mary, breakfast in Bondi", "kind": "activity" },
+        { "time": "12:00", "text": "333 bus from Bondi Beach to the CBD", "kind": "travel" },
+        { "time": "13:00", "text": "Check in to the hotel; pick up a picnic and drinks", "kind": "travel" },
+        { "time": "17:00", "text": "NYE fireworks at the Mare and Foal lawn, Royal Botanic Garden", "kind": "activity" }
+      ],
+      "notes": ["TODO: check whether the spot needs a ticket and what you can bring in (glass, alcohol)."]
+    },
+    {
+      "date": "2027-01-01",
+      "region": "Homeward",
+      "tz": "Australia/Sydney",
+      "title": "Fly home through Singapore",
+      "start": "Sydney CBD",
+      "stay": null,
+      "flight": ["sydSin", "sinLhr"],
+      "at": [151.1772, -33.9399],
+      "breakfast": "?",
+      "dinner": "Singapore Changi or the plane",
+      "items": [
+        { "time": "11:40", "text": "Flight Sydney to Singapore", "kind": "travel" },
+        { "time": "17:00", "text": "Land at Singapore Changi (Singapore time)", "kind": "travel" },
+        { "time": "23:15", "text": "Flight Singapore to London", "kind": "travel" }
+      ],
+      "notes": []
+    },
+    {
+      "date": "2027-01-02",
+      "region": "London",
+      "tz": "Europe/London",
+      "title": "Land at Heathrow, drive home",
+      "start": "Overnight flight",
+      "stay": null,
+      "flight": "sinLhr",
+      "breakfast": "Plane",
+      "dinner": "Home",
+      "items": [
+        { "time": "05:55", "text": "Land at Heathrow", "kind": "travel" },
+        { "time": "08:00", "text": "Pick up the car and drive home", "kind": "travel" }
+      ],
+      "notes": []
+    }
+  ]
+}

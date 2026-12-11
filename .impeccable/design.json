@@ -1,0 +1,962 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T11:00:58+00:00",
+  "title": "Design System: Australia Trip Map",
+  "extensions": {
+    "colorMeta": {
+      "harbour-ultramarine": {
+        "role": "primary",
+        "displayName": "Harbour Ultramarine",
+        "canonical": "#163a6b",
+        "tonalRamp": [
+          "oklch(15% 0.095 257.1)",
+          "oklch(26% 0.095 257.1)",
+          "oklch(37% 0.095 257.1)",
+          "oklch(48% 0.095 257.1)",
+          "oklch(59% 0.095 257.1)",
+          "oklch(70% 0.095 257.1)",
+          "oklch(82% 0.095 257.1)",
+          "oklch(95% 0.095 257.1)"
+        ]
+      },
+      "ultramarine-wash": {
+        "role": "neutral",
+        "displayName": "Ultramarine Wash",
+        "canonical": "#dce6ea",
+        "tonalRamp": [
+          "oklch(15% 0.012 223.5)",
+          "oklch(26% 0.012 223.5)",
+          "oklch(37% 0.012 223.5)",
+          "oklch(48% 0.012 223.5)",
+          "oklch(59% 0.012 223.5)",
+          "oklch(70% 0.012 223.5)",
+          "oklch(82% 0.012 223.5)",
+          "oklch(95% 0.012 223.5)"
+        ]
+      },
+      "sand-paper": {
+        "role": "neutral",
+        "displayName": "Sand Paper",
+        "canonical": "#efe1c2",
+        "tonalRamp": [
+          "oklch(15% 0.044 86.6)",
+          "oklch(26% 0.044 86.6)",
+          "oklch(37% 0.044 86.6)",
+          "oklch(48% 0.044 86.6)",
+          "oklch(59% 0.044 86.6)",
+          "oklch(70% 0.044 86.6)",
+          "oklch(82% 0.044 86.6)",
+          "oklch(95% 0.044 86.6)"
+        ]
+      },
+      "sand-paper-deep": {
+        "role": "neutral",
+        "displayName": "Sand Paper Deep",
+        "canonical": "#e3d0a8",
+        "tonalRamp": [
+          "oklch(15% 0.057 85.5)",
+          "oklch(26% 0.057 85.5)",
+          "oklch(37% 0.057 85.5)",
+          "oklch(48% 0.057 85.5)",
+          "oklch(59% 0.057 85.5)",
+          "oklch(70% 0.057 85.5)",
+          "oklch(82% 0.057 85.5)",
+          "oklch(95% 0.057 85.5)"
+        ]
+      },
+      "navy-ink": {
+        "role": "neutral",
+        "displayName": "Navy Ink",
+        "canonical": "#14233d",
+        "tonalRamp": [
+          "oklch(15% 0.053 260.8)",
+          "oklch(26% 0.053 260.8)",
+          "oklch(37% 0.053 260.8)",
+          "oklch(48% 0.053 260.8)",
+          "oklch(59% 0.053 260.8)",
+          "oklch(70% 0.053 260.8)",
+          "oklch(82% 0.053 260.8)",
+          "oklch(95% 0.053 260.8)"
+        ]
+      },
+      "slate-ink": {
+        "role": "neutral",
+        "displayName": "Slate Ink",
+        "canonical": "#4a5468",
+        "tonalRamp": [
+          "oklch(15% 0.035 264.1)",
+          "oklch(26% 0.035 264.1)",
+          "oklch(37% 0.035 264.1)",
+          "oklch(48% 0.035 264.1)",
+          "oklch(59% 0.035 264.1)",
+          "oklch(70% 0.035 264.1)",
+          "oklch(82% 0.035 264.1)",
+          "oklch(95% 0.035 264.1)"
+        ]
+      },
+      "ochre-wash": {
+        "role": "secondary",
+        "displayName": "Ochre Wash",
+        "canonical": "#fbe3a6",
+        "tonalRamp": [
+          "oklch(15% 0.082 89.0)",
+          "oklch(26% 0.082 89.0)",
+          "oklch(37% 0.082 89.0)",
+          "oklch(48% 0.082 89.0)",
+          "oklch(59% 0.082 89.0)",
+          "oklch(70% 0.082 89.0)",
+          "oklch(82% 0.082 89.0)",
+          "oklch(95% 0.082 89.0)"
+        ]
+      },
+      "ochre-ink": {
+        "role": "secondary",
+        "displayName": "Ochre Ink",
+        "canonical": "#8a4b06",
+        "tonalRamp": [
+          "oklch(15% 0.111 58.9)",
+          "oklch(26% 0.111 58.9)",
+          "oklch(37% 0.111 58.9)",
+          "oklch(48% 0.111 58.9)",
+          "oklch(59% 0.111 58.9)",
+          "oklch(70% 0.111 58.9)",
+          "oklch(82% 0.111 58.9)",
+          "oklch(95% 0.111 58.9)"
+        ]
+      },
+      "current-coral": {
+        "role": "secondary",
+        "displayName": "Current Coral",
+        "canonical": "#e0603e",
+        "tonalRamp": [
+          "oklch(15% 0.168 35.8)",
+          "oklch(26% 0.168 35.8)",
+          "oklch(37% 0.168 35.8)",
+          "oklch(48% 0.168 35.8)",
+          "oklch(59% 0.168 35.8)",
+          "oklch(70% 0.168 35.8)",
+          "oklch(82% 0.168 35.8)",
+          "oklch(95% 0.168 35.8)"
+        ]
+      },
+      "gap-rust": {
+        "role": "tertiary",
+        "displayName": "Gap Rust",
+        "canonical": "#b23c17",
+        "tonalRamp": [
+          "oklch(15% 0.160 36.7)",
+          "oklch(26% 0.160 36.7)",
+          "oklch(37% 0.160 36.7)",
+          "oklch(48% 0.160 36.7)",
+          "oklch(59% 0.160 36.7)",
+          "oklch(70% 0.160 36.7)",
+          "oklch(82% 0.160 36.7)",
+          "oklch(95% 0.160 36.7)"
+        ]
+      },
+      "on-band-cream": {
+        "role": "neutral",
+        "displayName": "On Band Cream",
+        "canonical": "#fff7e6",
+        "tonalRamp": [
+          "oklch(15% 0.024 85.8)",
+          "oklch(26% 0.024 85.8)",
+          "oklch(37% 0.024 85.8)",
+          "oklch(48% 0.024 85.8)",
+          "oklch(59% 0.024 85.8)",
+          "oklch(70% 0.024 85.8)",
+          "oklch(82% 0.024 85.8)",
+          "oklch(95% 0.024 85.8)"
+        ]
+      },
+      "on-band-mist": {
+        "role": "neutral",
+        "displayName": "On Band Mist",
+        "canonical": "#d3dcea",
+        "tonalRamp": [
+          "oklch(15% 0.022 259.2)",
+          "oklch(26% 0.022 259.2)",
+          "oklch(37% 0.022 259.2)",
+          "oklch(48% 0.022 259.2)",
+          "oklch(59% 0.022 259.2)",
+          "oklch(70% 0.022 259.2)",
+          "oklch(82% 0.022 259.2)",
+          "oklch(95% 0.022 259.2)"
+        ]
+      },
+      "sea-mist": {
+        "role": "neutral",
+        "displayName": "Sea Mist",
+        "canonical": "#cfe0e2",
+        "tonalRamp": [
+          "oklch(15% 0.018 205.3)",
+          "oklch(26% 0.018 205.3)",
+          "oklch(37% 0.018 205.3)",
+          "oklch(48% 0.018 205.3)",
+          "oklch(59% 0.018 205.3)",
+          "oklch(70% 0.018 205.3)",
+          "oklch(82% 0.018 205.3)",
+          "oklch(95% 0.018 205.3)"
+        ]
+      },
+      "eucalypt": {
+        "role": "tertiary",
+        "displayName": "Eucalypt",
+        "canonical": "#3d7a52",
+        "tonalRamp": [
+          "oklch(15% 0.090 153.4)",
+          "oklch(26% 0.090 153.4)",
+          "oklch(37% 0.090 153.4)",
+          "oklch(48% 0.090 153.4)",
+          "oklch(59% 0.090 153.4)",
+          "oklch(70% 0.090 153.4)",
+          "oklch(82% 0.090 153.4)",
+          "oklch(95% 0.090 153.4)"
+        ]
+      },
+      "tick-stone": {
+        "role": "neutral",
+        "displayName": "Tick Stone",
+        "canonical": "#9a8f76",
+        "tonalRamp": [
+          "oklch(15% 0.038 87.1)",
+          "oklch(26% 0.038 87.1)",
+          "oklch(37% 0.038 87.1)",
+          "oklch(48% 0.038 87.1)",
+          "oklch(59% 0.038 87.1)",
+          "oklch(70% 0.038 87.1)",
+          "oklch(82% 0.038 87.1)",
+          "oklch(95% 0.038 87.1)"
+        ]
+      },
+      "rule-sand": {
+        "role": "neutral",
+        "displayName": "Rule Sand",
+        "canonical": "#d3bf95",
+        "tonalRamp": [
+          "oklch(15% 0.060 85.5)",
+          "oklch(26% 0.060 85.5)",
+          "oklch(37% 0.060 85.5)",
+          "oklch(48% 0.060 85.5)",
+          "oklch(59% 0.060 85.5)",
+          "oklch(70% 0.060 85.5)",
+          "oklch(82% 0.060 85.5)",
+          "oklch(95% 0.060 85.5)"
+        ]
+      },
+      "leg-singapore": {
+        "role": "tertiary",
+        "displayName": "Leg Singapore",
+        "canonical": "#2c8c7a",
+        "tonalRamp": [
+          "oklch(15% 0.092 177.8)",
+          "oklch(26% 0.092 177.8)",
+          "oklch(37% 0.092 177.8)",
+          "oklch(48% 0.092 177.8)",
+          "oklch(59% 0.092 177.8)",
+          "oklch(70% 0.092 177.8)",
+          "oklch(82% 0.092 177.8)",
+          "oklch(95% 0.092 177.8)"
+        ]
+      },
+      "leg-home": {
+        "role": "neutral",
+        "displayName": "Leg Home",
+        "canonical": "#7d8794",
+        "tonalRamp": [
+          "oklch(15% 0.023 255.0)",
+          "oklch(26% 0.023 255.0)",
+          "oklch(37% 0.023 255.0)",
+          "oklch(48% 0.023 255.0)",
+          "oklch(59% 0.023 255.0)",
+          "oklch(70% 0.023 255.0)",
+          "oklch(82% 0.023 255.0)",
+          "oklch(95% 0.023 255.0)"
+        ]
+      },
+      "night-ultramarine": {
+        "role": "primary",
+        "displayName": "Night Ultramarine",
+        "canonical": "#2b5a9a",
+        "tonalRamp": [
+          "oklch(15% 0.116 256.8)",
+          "oklch(26% 0.116 256.8)",
+          "oklch(37% 0.116 256.8)",
+          "oklch(48% 0.116 256.8)",
+          "oklch(59% 0.116 256.8)",
+          "oklch(70% 0.116 256.8)",
+          "oklch(82% 0.116 256.8)",
+          "oklch(95% 0.116 256.8)"
+        ]
+      },
+      "night-ultramarine-wash": {
+        "role": "neutral",
+        "displayName": "Night Ultramarine Wash",
+        "canonical": "#1a2b44",
+        "tonalRamp": [
+          "oklch(15% 0.051 257.9)",
+          "oklch(26% 0.051 257.9)",
+          "oklch(37% 0.051 257.9)",
+          "oklch(48% 0.051 257.9)",
+          "oklch(59% 0.051 257.9)",
+          "oklch(70% 0.051 257.9)",
+          "oklch(82% 0.051 257.9)",
+          "oklch(95% 0.051 257.9)"
+        ]
+      },
+      "night-paper": {
+        "role": "neutral",
+        "displayName": "Night Paper",
+        "canonical": "#14213a",
+        "tonalRamp": [
+          "oklch(15% 0.051 262.5)",
+          "oklch(26% 0.051 262.5)",
+          "oklch(37% 0.051 262.5)",
+          "oklch(48% 0.051 262.5)",
+          "oklch(59% 0.051 262.5)",
+          "oklch(70% 0.051 262.5)",
+          "oklch(82% 0.051 262.5)",
+          "oklch(95% 0.051 262.5)"
+        ]
+      },
+      "night-paper-deep": {
+        "role": "neutral",
+        "displayName": "Night Paper Deep",
+        "canonical": "#1e2d48",
+        "tonalRamp": [
+          "oklch(15% 0.053 261.5)",
+          "oklch(26% 0.053 261.5)",
+          "oklch(37% 0.053 261.5)",
+          "oklch(48% 0.053 261.5)",
+          "oklch(59% 0.053 261.5)",
+          "oklch(70% 0.053 261.5)",
+          "oklch(82% 0.053 261.5)",
+          "oklch(95% 0.053 261.5)"
+        ]
+      },
+      "night-ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#f1e9d6",
+        "tonalRamp": [
+          "oklch(15% 0.027 87.9)",
+          "oklch(26% 0.027 87.9)",
+          "oklch(37% 0.027 87.9)",
+          "oklch(48% 0.027 87.9)",
+          "oklch(59% 0.027 87.9)",
+          "oklch(70% 0.027 87.9)",
+          "oklch(82% 0.027 87.9)",
+          "oklch(95% 0.027 87.9)"
+        ]
+      },
+      "night-ink-soft": {
+        "role": "neutral",
+        "displayName": "Night Ink Soft",
+        "canonical": "#b7bfcc",
+        "tonalRamp": [
+          "oklch(15% 0.020 260.2)",
+          "oklch(26% 0.020 260.2)",
+          "oklch(37% 0.020 260.2)",
+          "oklch(48% 0.020 260.2)",
+          "oklch(59% 0.020 260.2)",
+          "oklch(70% 0.020 260.2)",
+          "oklch(82% 0.020 260.2)",
+          "oklch(95% 0.020 260.2)"
+        ]
+      },
+      "night-ochre-wash": {
+        "role": "secondary",
+        "displayName": "Night Ochre Wash",
+        "canonical": "#4d3a12",
+        "tonalRamp": [
+          "oklch(15% 0.061 82.9)",
+          "oklch(26% 0.061 82.9)",
+          "oklch(37% 0.061 82.9)",
+          "oklch(48% 0.061 82.9)",
+          "oklch(59% 0.061 82.9)",
+          "oklch(70% 0.061 82.9)",
+          "oklch(82% 0.061 82.9)",
+          "oklch(95% 0.061 82.9)"
+        ]
+      },
+      "night-ochre-ink": {
+        "role": "secondary",
+        "displayName": "Night Ochre Ink",
+        "canonical": "#f6c35a",
+        "tonalRamp": [
+          "oklch(15% 0.135 83.0)",
+          "oklch(26% 0.135 83.0)",
+          "oklch(37% 0.135 83.0)",
+          "oklch(48% 0.135 83.0)",
+          "oklch(59% 0.135 83.0)",
+          "oklch(70% 0.135 83.0)",
+          "oklch(82% 0.135 83.0)",
+          "oklch(95% 0.135 83.0)"
+        ]
+      },
+      "night-ochre-solid": {
+        "role": "secondary",
+        "displayName": "Night Ochre Solid",
+        "canonical": "#e0a53a",
+        "tonalRamp": [
+          "oklch(15% 0.137 78.4)",
+          "oklch(26% 0.137 78.4)",
+          "oklch(37% 0.137 78.4)",
+          "oklch(48% 0.137 78.4)",
+          "oklch(59% 0.137 78.4)",
+          "oklch(70% 0.137 78.4)",
+          "oklch(82% 0.137 78.4)",
+          "oklch(95% 0.137 78.4)"
+        ]
+      },
+      "night-coral": {
+        "role": "secondary",
+        "displayName": "Night Coral",
+        "canonical": "#ff7a52",
+        "tonalRamp": [
+          "oklch(15% 0.172 37.4)",
+          "oklch(26% 0.172 37.4)",
+          "oklch(37% 0.172 37.4)",
+          "oklch(48% 0.172 37.4)",
+          "oklch(59% 0.172 37.4)",
+          "oklch(70% 0.172 37.4)",
+          "oklch(82% 0.172 37.4)",
+          "oklch(95% 0.172 37.4)"
+        ]
+      },
+      "night-gap": {
+        "role": "tertiary",
+        "displayName": "Night Gap",
+        "canonical": "#ff9a70",
+        "tonalRamp": [
+          "oklch(15% 0.134 43.0)",
+          "oklch(26% 0.134 43.0)",
+          "oklch(37% 0.134 43.0)",
+          "oklch(48% 0.134 43.0)",
+          "oklch(59% 0.134 43.0)",
+          "oklch(70% 0.134 43.0)",
+          "oklch(82% 0.134 43.0)",
+          "oklch(95% 0.134 43.0)"
+        ]
+      },
+      "night-on-band-mist": {
+        "role": "neutral",
+        "displayName": "Night On Band Mist",
+        "canonical": "#c3cfe2",
+        "tonalRamp": [
+          "oklch(15% 0.030 259.6)",
+          "oklch(26% 0.030 259.6)",
+          "oklch(37% 0.030 259.6)",
+          "oklch(48% 0.030 259.6)",
+          "oklch(59% 0.030 259.6)",
+          "oklch(70% 0.030 259.6)",
+          "oklch(82% 0.030 259.6)",
+          "oklch(95% 0.030 259.6)"
+        ]
+      },
+      "night-sea": {
+        "role": "neutral",
+        "displayName": "Night Sea",
+        "canonical": "#0c1626",
+        "tonalRamp": [
+          "oklch(15% 0.036 259.5)",
+          "oklch(26% 0.036 259.5)",
+          "oklch(37% 0.036 259.5)",
+          "oklch(48% 0.036 259.5)",
+          "oklch(59% 0.036 259.5)",
+          "oklch(70% 0.036 259.5)",
+          "oklch(82% 0.036 259.5)",
+          "oklch(95% 0.036 259.5)"
+        ]
+      },
+      "night-eucalypt": {
+        "role": "tertiary",
+        "displayName": "Night Eucalypt",
+        "canonical": "#74c290",
+        "tonalRamp": [
+          "oklch(15% 0.106 154.8)",
+          "oklch(26% 0.106 154.8)",
+          "oklch(37% 0.106 154.8)",
+          "oklch(48% 0.106 154.8)",
+          "oklch(59% 0.106 154.8)",
+          "oklch(70% 0.106 154.8)",
+          "oklch(82% 0.106 154.8)",
+          "oklch(95% 0.106 154.8)"
+        ]
+      },
+      "night-tick": {
+        "role": "neutral",
+        "displayName": "Night Tick",
+        "canonical": "#6c7486",
+        "tonalRamp": [
+          "oklch(15% 0.030 266.4)",
+          "oklch(26% 0.030 266.4)",
+          "oklch(37% 0.030 266.4)",
+          "oklch(48% 0.030 266.4)",
+          "oklch(59% 0.030 266.4)",
+          "oklch(70% 0.030 266.4)",
+          "oklch(82% 0.030 266.4)",
+          "oklch(95% 0.030 266.4)"
+        ]
+      },
+      "night-route": {
+        "role": "primary",
+        "displayName": "Night Route",
+        "canonical": "#8fb0e0",
+        "tonalRamp": [
+          "oklch(15% 0.079 257.7)",
+          "oklch(26% 0.079 257.7)",
+          "oklch(37% 0.079 257.7)",
+          "oklch(48% 0.079 257.7)",
+          "oklch(59% 0.079 257.7)",
+          "oklch(70% 0.079 257.7)",
+          "oklch(82% 0.079 257.7)",
+          "oklch(95% 0.079 257.7)"
+        ]
+      },
+      "night-label": {
+        "role": "primary",
+        "displayName": "Night Label",
+        "canonical": "#a9c3ea",
+        "tonalRamp": [
+          "oklch(15% 0.062 258.4)",
+          "oklch(26% 0.062 258.4)",
+          "oklch(37% 0.062 258.4)",
+          "oklch(48% 0.062 258.4)",
+          "oklch(59% 0.062 258.4)",
+          "oklch(70% 0.062 258.4)",
+          "oklch(82% 0.062 258.4)",
+          "oklch(95% 0.062 258.4)"
+        ]
+      },
+      "night-rule": {
+        "role": "neutral",
+        "displayName": "Night Rule",
+        "canonical": "#2e3e5a",
+        "tonalRamp": [
+          "oklch(15% 0.053 261.2)",
+          "oklch(26% 0.053 261.2)",
+          "oklch(37% 0.053 261.2)",
+          "oklch(48% 0.053 261.2)",
+          "oklch(59% 0.053 261.2)",
+          "oklch(70% 0.053 261.2)",
+          "oklch(82% 0.053 261.2)",
+          "oklch(95% 0.053 261.2)"
+        ]
+      },
+      "night-leg-singapore": {
+        "role": "tertiary",
+        "displayName": "Night Leg Singapore",
+        "canonical": "#4fb3a0",
+        "tonalRamp": [
+          "oklch(15% 0.098 178.9)",
+          "oklch(26% 0.098 178.9)",
+          "oklch(37% 0.098 178.9)",
+          "oklch(48% 0.098 178.9)",
+          "oklch(59% 0.098 178.9)",
+          "oklch(70% 0.098 178.9)",
+          "oklch(82% 0.098 178.9)",
+          "oklch(95% 0.098 178.9)"
+        ]
+      },
+      "night-leg-home": {
+        "role": "neutral",
+        "displayName": "Night Leg Home",
+        "canonical": "#8a939e",
+        "tonalRamp": [
+          "oklch(15% 0.019 253.4)",
+          "oklch(26% 0.019 253.4)",
+          "oklch(37% 0.019 253.4)",
+          "oklch(48% 0.019 253.4)",
+          "oklch(59% 0.019 253.4)",
+          "oklch(70% 0.019 253.4)",
+          "oklch(82% 0.019 253.4)",
+          "oklch(95% 0.019 253.4)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Day title."
+      },
+      "time-large": {
+        "displayName": "Time, large",
+        "purpose": "Time in the next row."
+      },
+      "time": {
+        "displayName": "Time",
+        "purpose": "Flight and timeline times, ochre ink."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Base text."
+      },
+      "body-small": {
+        "displayName": "Body small",
+        "purpose": "Brief, timeline, meals."
+      },
+      "chip": {
+        "displayName": "Chip",
+        "purpose": "Floating chips."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Prev/next."
+      },
+      "band-label": {
+        "displayName": "Band label",
+        "purpose": "Date and region on the horizon's deep band, uppercase."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels and section headings, uppercase, ultramarine."
+      }
+    },
+    "horizons": {
+      "vars": {
+        "--h1": "sky",
+        "--h2": "middle band",
+        "--h3": "deep band (date band)",
+        "--hs": "sun or moon disc",
+        "--sun-y": "disc centre; default is the sea line",
+        "--shape": "optional flat silhouette on the sea line"
+      },
+      "light": {
+        "tropic": {
+          "--h1": "#f4a582",
+          "--h2": "#2c8c7a",
+          "--h3": "#124a45",
+          "--hs": "#ffe8b0",
+          "--sun-y": "30px"
+        },
+        "sunset": {
+          "--h1": "#f2b134",
+          "--h2": "#e0603e",
+          "--h3": "#163a6b",
+          "--hs": "#fff1cf"
+        },
+        "island": {
+          "--h1": "#f2b134",
+          "--h2": "#e0603e",
+          "--h3": "#163a6b",
+          "--hs": "#fff1cf",
+          "--sun-y": "36px",
+          "--shape": "low island silhouette, #163a6b"
+        },
+        "harbour": {
+          "--h1": "#a9d3df",
+          "--h2": "#3f88b0",
+          "--h3": "#163a6b",
+          "--hs": "#f2b134",
+          "--sun-y": "22px"
+        },
+        "ridges": {
+          "--h1": "#c9d6e3",
+          "--h2": "#c9d6e3",
+          "--h3": "#2a4466",
+          "--hs": "#fff4dc",
+          "--sun-y": "38px",
+          "--shape": "two haze ridges, #8ea4bf and #5b7598"
+        },
+        "grey": {
+          "--h1": "#c3c8cf",
+          "--h2": "#8a939e",
+          "--h3": "#39424e",
+          "--hs": "#eef0f2",
+          "--sun-y": "34px"
+        }
+      },
+      "dark": {
+        "all": {
+          "--hs": "#ece4cc"
+        },
+        "tropic": {
+          "--h1": "#8a4a62",
+          "--h2": "#1d5f56",
+          "--h3": "#0f2f2c"
+        },
+        "sunset": {
+          "--h1": "#b0662a",
+          "--h2": "#7a2f22",
+          "--h3": "#0f2340"
+        },
+        "island": {
+          "--h1": "#b0662a",
+          "--h2": "#7a2f22",
+          "--h3": "#0f2340"
+        },
+        "harbour": {
+          "--h1": "#3d6c96",
+          "--h2": "#1d4466",
+          "--h3": "#0c1f3a"
+        },
+        "ridges": {
+          "--h1": "#4a6080",
+          "--h2": "#4a6080",
+          "--h3": "#142339",
+          "--shape": "ridges #324660 and #22334c"
+        },
+        "grey": {
+          "--h1": "#5a616b",
+          "--h2": "#353b44",
+          "--h3": "#1c2128"
+        }
+      },
+      "regionMap": {
+        "Singapore": "tropic",
+        "Fremantle": "sunset",
+        "Perth": "sunset",
+        "Rottnest Island": "island",
+        "Sydney": "harbour",
+        "Bondi": "harbour",
+        "Homeward": "harbour",
+        "Blue Mountains": "ridges",
+        "London": "grey",
+        "fallback": "harbour"
+      }
+    },
+    "legInks": {
+      "light": {
+        "sg": "#2c8c7a",
+        "wa": "#e0603e",
+        "nsw": "#163a6b",
+        "home": "#7d8794"
+      },
+      "dark": {
+        "sg": "#4fb3a0",
+        "wa": "#ff7a52",
+        "nsw": "#8fb0e0",
+        "home": "#8a939e"
+      }
+    },
+    "route": {
+      "todo": {
+        "color": "var(--route)",
+        "opacity": 0.5,
+        "groundWidth": 2.5,
+        "groundDash": [
+          1,
+          2
+        ],
+        "dottedWidth": 3,
+        "dottedDash": [
+          0,
+          2
+        ]
+      },
+      "done": {
+        "color": "var(--route-done)",
+        "opacity": 1,
+        "width": 4,
+        "dottedDash": [
+          0,
+          2
+        ]
+      },
+      "dotted": "flights and day trips",
+      "light": {
+        "--route": "#163a6b",
+        "--route-done": "#3d7a52"
+      },
+      "dark": {
+        "--route": "#8fb0e0",
+        "--route-done": "#74c290"
+      }
+    },
+    "shadows": [
+      {
+        "name": "chip-float",
+        "value": "0 4px 14px rgb(0 0 0 / .22)",
+        "purpose": "Floating chips over the map."
+      },
+      {
+        "name": "pin-rest",
+        "value": "0 1px 3px rgb(0 0 0 / .3)",
+        "purpose": "Receded pins."
+      },
+      {
+        "name": "pin-lifted",
+        "value": "0 6px 14px rgb(0 0 0 / .35)",
+        "purpose": "Current pin."
+      },
+      {
+        "name": "sheet",
+        "value": "0 -10px 30px rgb(0 0 0 / .2)",
+        "purpose": "Bottom sheet on phones."
+      },
+      {
+        "name": "panel",
+        "value": "-8px 0 30px rgb(0 0 0 / .12)",
+        "purpose": "Side panel from 900px."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "All transitions and animations."
+      },
+      {
+        "name": "sheet",
+        "value": ".45s",
+        "purpose": "Sheet drag settle."
+      },
+      {
+        "name": "unfurl",
+        "value": ".55s",
+        "purpose": "Detail unfurls downward (grid rows + clip-path)."
+      },
+      {
+        "name": "slide",
+        "value": ".5s",
+        "purpose": "New card slides in from the direction of travel, 28px, with a 3px blur."
+      },
+      {
+        "name": "bloom",
+        "value": "1.6s once",
+        "purpose": "Current pin's single bloom ring, scale 1 to 2.6."
+      },
+      {
+        "name": "pin-grow",
+        "value": ".5s",
+        "purpose": "Pin size change."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: no-preference",
+        "purpose": "All motion is behind this query."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "panel",
+        "value": "900px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Day Chip",
+      "kind": "chip",
+      "refersTo": "day-chip",
+      "description": "Ultramarine chip floating over the map.",
+      "html": "<div class=\"ds-chip\">Day 8 of 15</div>",
+      "css": ".ds-chip{display:inline-block;background:var(--ultra,#163a6b);color:var(--on-band,#fff7e6);border-radius:8px;padding:7px 14px;font:700 14px/1.55 Jost,system-ui,sans-serif;font-variant-numeric:tabular-nums;box-shadow:0 4px 14px rgb(0 0 0/.22)}"
+    },
+    {
+      "name": "Offline Chip",
+      "kind": "button",
+      "description": "Save-for-offline chip with an ochre dot; turns sand with a eucalypt dot once saved.",
+      "html": "<button class=\"ds-offline\">Save for offline</button> <button class=\"ds-offline ds-saved\">Saved offline</button>",
+      "css": ".ds-offline{display:inline-flex;align-items:center;gap:8px;min-height:44px;border:0;background:var(--ultra,#163a6b);color:var(--on-band,#fff7e6);border-radius:8px;padding:7px 14px;font:700 14px Jost,system-ui,sans-serif;box-shadow:0 4px 14px rgb(0 0 0/.22);cursor:pointer}.ds-offline::before{content:\"\";width:8px;height:8px;border-radius:50%;background:#f2b134}.ds-offline.ds-saved{background:var(--paper,#efe1c2);color:var(--ink-soft,#4a5468);font-weight:400}.ds-offline.ds-saved::before{background:var(--ok,#3d7a52)}.ds-offline:focus-visible{outline:2px solid var(--sun-ink,#8a4b06);outline-offset:2px}"
+    },
+    {
+      "name": "Day Button",
+      "kind": "button",
+      "refersTo": "day-button",
+      "description": "Prev/next day; sand at rest, ochre wash on hover.",
+      "html": "<button class=\"ds-btn\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M15 18l-6-6 6-6\"/></svg>Fri 25</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:4px;border:0;border-radius:10px;min-height:44px;padding:0 12px;font:500 14px Jost,system-ui,sans-serif;font-variant-numeric:tabular-nums;background:var(--paper-2,#e3d0a8);color:var(--ink,#14233d);cursor:pointer;transition:background-color .2s}.ds-btn:hover,.ds-btn:active{background:var(--sun-wash,#fbe3a6)}.ds-btn:focus-visible{outline:2px solid var(--sun-ink,#8a4b06);outline-offset:2px}.ds-btn:disabled{opacity:.35}"
+    },
+    {
+      "name": "Next Row",
+      "kind": "custom",
+      "refersTo": "next-row",
+      "description": "The timed next-up row: ochre wash by day, solid ochre with dark ink at night.",
+      "html": "<div class=\"ds-next\"><span class=\"ds-time\">10:00</span><span>Wine tour in the Swan Valley</span></div><div class=\"ds-next ds-night\"><span class=\"ds-time\">06:00</span><span>Sunrise swim</span></div>",
+      "css": ".ds-next{display:flex;gap:14px;align-items:baseline;background:#fbe3a6;color:#14233d;border-radius:8px;padding:10px 14px;margin-bottom:8px;font:400 16px/1.55 Jost,system-ui,sans-serif}.ds-time{font-size:26px;line-height:1;font-weight:700;font-variant-numeric:tabular-nums;color:#8a4b06}.ds-night{background:#e0a53a;color:#14213a}.ds-night .ds-time{color:#14213a}"
+    },
+    {
+      "name": "Poster Horizon Head",
+      "kind": "custom",
+      "description": "Per-region flat-ink horizon with a plain disc; date band on the deep ink.",
+      "html": "<header class=\"ds-head\" style=\"--h1:#f2b134;--h2:#e0603e;--h3:#163a6b;--hs:#fff1cf\"><div class=\"ds-when\"><span>Sat 26 Dec</span><span class=\"ds-region\">Perth</span></div></header>",
+      "css": ".ds-head{color:#fff7e6;padding:76px 18px 10px;background:linear-gradient(transparent 66px, var(--h3) 66px), radial-gradient(circle at 74% var(--sun-y, 66px), var(--hs) 0 17px, transparent 17.5px), linear-gradient(var(--h1) 40px, var(--h2) 40px);font:500 14px Jost,system-ui,sans-serif}.ds-when{display:flex;justify-content:space-between;letter-spacing:.1em;text-transform:uppercase;font-variant-numeric:tabular-nums}.ds-region{color:#d3dcea}"
+    },
+    {
+      "name": "Pins",
+      "kind": "custom",
+      "refersTo": "pin-current",
+      "description": "Receded ultramarine pins; the current stay lifts in coral with one bloom.",
+      "html": "<span class=\"ds-pin\"></span> <span class=\"ds-pin ds-on\"></span>",
+      "css": ".ds-pin{display:inline-block;position:relative;vertical-align:middle;width:16px;height:16px;border-radius:50%;border:3px solid #efe1c2;background:#163a6b;opacity:.7;box-shadow:0 1px 3px rgb(0 0 0/.3);margin:20px}.ds-pin.ds-on{width:30px;height:30px;background:#e0603e;opacity:1;box-shadow:0 6px 14px rgb(0 0 0/.35)}@media (prefers-reduced-motion:no-preference){.ds-pin.ds-on::before{content:\"\";position:absolute;inset:-3px;border-radius:50%;border:2px solid #e0603e;animation:ds-bloom 1.6s cubic-bezier(.16,1,.3,1) both}@keyframes ds-bloom{from{transform:scale(1);opacity:.7}to{transform:scale(2.6);opacity:0}}}"
+    },
+    {
+      "name": "Day Ticks",
+      "kind": "nav",
+      "description": "Day ticks grouped and dyed by leg; the current tick is taller and full ink.",
+      "html": "<div class=\"ds-dots\"><i style=\"--leg:#2c8c7a\"></i><i style=\"--leg:#2c8c7a\"></i><i class=\"ds-gap\" style=\"--leg:#e0603e\"></i><i class=\"ds-cur\" style=\"--leg:#e0603e\"></i><i class=\"ds-gap\" style=\"--leg:#163a6b\"></i><i style=\"--leg:#163a6b\"></i></div>",
+      "css": ".ds-dots{display:flex;align-items:center;height:44px}.ds-dots i{width:3px;height:12px;border-radius:2px;margin:0 4.5px;background:var(--leg);opacity:.45}.ds-dots i.ds-gap{margin-left:10.5px}.ds-dots i.ds-cur{width:4px;height:22px;opacity:1}"
+    },
+    {
+      "name": "Note Flag",
+      "kind": "card",
+      "refersTo": "note-flag",
+      "description": "Ultramarine-wash note block.",
+      "html": "<div class=\"ds-flag\">Bring the ferry tickets printed.</div>",
+      "css": ".ds-flag{font:400 14px/1.55 Jost,system-ui,sans-serif;background:#dce6ea;color:#14233d;border-radius:8px;padding:8px 12px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Holiday Poster Litho",
+    "overview": "\n**Creative North Star: \"Holiday Poster Litho\"**\n\nThe trip reads as a run of 1930s Australian holiday posters laid over a quiet map. Every colour is a flat lithographic ink: harbour ultramarine carries the shell (chips, pins, route, the date band), warm sand paper is the sheet ground, sun ochre marks what has a time, coral marks where you are today, and eucalypt green marks the road already travelled. The sheet's head is a poster horizon for the current region: flat bands of sky, a plain sun or moon disc, and a deep band that the date sits on.\n\nThe layout is a full-bleed map with one sheet: a bottom sheet on phones and a 440px side panel from 900px up. The density is glance-first. A large day title, one Sleep line and one ochre \"next\" row with a big time fill the first view, and the rest of the detail unfurls below. Hierarchy comes from scale and weight within a single geometric sans; there is no second typeface.\n\nNight is a separate print of the same poster, not an inverted one. The paper turns to deep navy, each horizon band steps darker in value, the sun becomes a moon, and the next-up row turns solid ochre with dark ink.",
+    "keyCharacteristics": [
+      "Flat inks with hard stops only; colours never blend inside a band.",
+      "Ultramarine shell, sand paper ground, coral for now, eucalypt for done.",
+      "Ochre fills belong to timed rows.",
+      "One per-region poster horizon in the head of the sheet.",
+      "Jost at 400, 500 and 700 for everything.",
+      "Light and dark are two full token sets."
+    ],
+    "rules": [
+      {
+        "name": "The Ochre Reservation Rule",
+        "body": "Ochre fills only timed rows (the \"next\" row), and ochre ink only colours times. Beyond that, ochre appears only as interaction feedback (hover and active wash, focus ring, selection). Never use it as decoration or as a resting fill for a control.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Coral Rule",
+        "body": "Coral marks the current stay: one pin, one bloom. It never fills a surface. Its only other use is the WA leg ink on day ticks and horizon bands.",
+        "section": "colors"
+      },
+      {
+        "name": "The Route Rule",
+        "body": "Legs still to come are drawn in ultramarine (`--route`) at 50% opacity: ground legs dashed at 2.5px, flights and day trips dotted at 3px. Travelled legs turn eucalypt (`--route-done`) at full opacity and 4px, solid for ground legs and still dotted for flights and day trips. The map reads both colours from CSS, so each theme carries its own pair.",
+        "section": "colors"
+      },
+      {
+        "name": "The Night Print Rule",
+        "body": "Dark mode is a separate print with its own tokens for every role. Each horizon band is a clear value step darker than the one above it, and the disc becomes a moon.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tabular Time Rule",
+        "body": "Every time, date and day count is set in tabular figures.",
+        "section": "typography"
+      },
+      {
+        "name": "The Lift-the-Present Rule",
+        "body": "Only the current pin lifts. It grows from 16px to 30px, turns coral and goes to full opacity, and it blooms once (1.6s, a ring scaling to 2.6x and fading out). Other pins stay ultramarine at 70% opacity. The bloom only runs when the user has not asked for reduced motion.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every horizon band a flat ink with hard stops, defined through `--h1`/`--h2`/`--h3`/`--hs`/`--sun-y`/`--shape`, with a night set that steps down in value.",
+      "Do keep ochre fills for timed rows, ochre ink for times, and solid ochre with dark ink for the next row at night.",
+      "Do draw future legs in ultramarine at 50% opacity and travelled legs in eucalypt; dot flights and day trips, dash ground legs.",
+      "Do lift only the current pin: coral, 30px, a single bloom. Receded pins stay ultramarine at 70% opacity.",
+      "Do dye day ticks in their leg's ink.",
+      "Do set times, dates and counts in tabular Jost 700.",
+      "Do give every control a tap target of at least 44px, and gate all motion behind `prefers-reduced-motion: no-preference`."
+    ],
+    "donts": [
+      "Don't blend colours inside a band, and don't draw rays around the sun; the disc stays plain.",
+      "Don't use ochre as a resting fill for buttons or chips, or as decoration.",
+      "Don't use coral anywhere except the current pin and the WA leg ink.",
+      "Don't add a second typeface or weights outside 400, 500 and 700.",
+      "Don't use hard offset shadows; elevation stays soft and ambient.",
+      "Don't reuse light tokens at night; every role has its own night value."
+    ]
+  }
+}

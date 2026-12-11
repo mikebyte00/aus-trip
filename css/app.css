@@ -1,0 +1,200 @@
+/* Holiday poster litho: flat inks, a poster horizon per city in the sheet's head,
+   harbour ultramarine for the shell, sun ochre only for what's timed or tappable.
+   Full-bleed map, bottom sheet on phones, side panel from 900px. */
+@font-face { font-family: "Jost"; src: url(../fonts/jost-latin-400-normal.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Jost"; src: url(../fonts/jost-latin-500-normal.woff2) format("woff2"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Jost"; src: url(../fonts/jost-latin-700-normal.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+
+:root {
+  --ultra: #163a6b;       /* harbour ultramarine: the shell */
+  --ultra-wash: #dce6ea;
+  --paper: #efe1c2;       /* sand */
+  --paper-2: #e3d0a8;
+  --ink: #14233d;
+  --ink-soft: #4a5468;
+  --sun-wash: #fbe3a6;    /* ochre: timed and tappable only */
+  --sun-ink: #8a4b06;
+  --coral: #e0603e;       /* current pin */
+  --gap: #b23c17;
+  --on-band: #fff7e6;
+  --on-band-soft: #d3dcea;
+  --sea: #cfe0e2;
+  --ok: #3d7a52;
+  --tick: #9a8f76;
+  --route: #163a6b;
+  --route-done: #3d7a52;
+  --label: #163a6b;
+  --rule: #d3bf95;
+  --shadow: 0 0 0;
+  --leg-sg: #2c8c7a; --leg-wa: #e0603e; --leg-nsw: #163a6b; --leg-home: #7d8794;
+  --font: "Jost", system-ui, sans-serif;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --ultra: #2b5a9a; --ultra-wash: #1a2b44;
+  --paper: #14213a; --paper-2: #1e2d48;
+  --ink: #f1e9d6; --ink-soft: #b7bfcc;
+  --sun-wash: #4d3a12; --sun-ink: #f6c35a;
+  --next-bg: #e0a53a; --next-fg: #14213a; /* at night the next-up row is solid ochre with dark ink */
+  --coral: #ff7a52; --gap: #ff9a70;
+  --on-band: #fff7e6; --on-band-soft: #c3cfe2;
+  --sea: #0c1626; --ok: #74c290; --tick: #6c7486;
+  --route: #8fb0e0; --route-done: #74c290; --label: #a9c3ea; --rule: #2e3e5a; --shadow: 0 0 0;
+  --leg-sg: #4fb3a0; --leg-wa: #ff7a52; --leg-nsw: #8fb0e0; --leg-home: #8a939e;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; }
+body { background: var(--sea); color: var(--ink); font: 16px/1.55 var(--font); overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+::selection { background: var(--sun-wash); color: var(--ink); }
+:focus-visible { outline: 2px solid var(--sun-ink); outline-offset: 2px; border-radius: 6px; }
+button { font: inherit; color: inherit; }
+#app { position: fixed; inset: 0; }
+#map { position: absolute; inset: 0; background: var(--sea); }
+
+/* Poster horizons, one per city: flat bands of sky, a plain sun or moon disc, then the deep band the date sits on.
+   --h1 sky, --h2 middle band, --h3 deep band, --hs the disc. Hard stops only: litho inks never blend. */
+/* --sun-y: where the disc's centre sits (at --sky it is half-set on the sea line). --shape: an optional flat silhouette on the sea line. */
+[data-pattern="tropic"]  { --h1: #f4a582; --h2: #2c8c7a; --h3: #124a45; --hs: #ffe8b0; --sun-y: 30px; }
+[data-pattern="sunset"]  { --h1: #f2b134; --h2: #e0603e; --h3: #163a6b; --hs: #fff1cf; }
+[data-pattern="island"]  { --h1: #f2b134; --h2: #e0603e; --h3: #163a6b; --hs: #fff1cf; --sun-y: 36px;
+  --shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 24' preserveAspectRatio='none'%3E%3Cpath d='M30 24C60 14 90 12 130 16 160 8 200 10 230 18 250 16 270 20 290 24Z' fill='%23163a6b'/%3E%3C/svg%3E"); }
+[data-pattern="harbour"] { --h1: #a9d3df; --h2: #3f88b0; --h3: #163a6b; --hs: #f2b134; --sun-y: 22px; }
+[data-pattern="ridges"]  { --h1: #c9d6e3; --h2: #c9d6e3; --h3: #2a4466; --hs: #fff4dc; --sun-y: 38px;
+  --ridge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 24' preserveAspectRatio='none'%3E%3Cpath d='M0 10 40 4 90 12 150 2 210 11 260 5 320 13 370 6 400 9V24H0Z' fill='%238ea4bf'/%3E%3Cpath d='M0 18 60 11 120 19 190 9 250 18 310 12 400 17V24H0Z' fill='%235b7598'/%3E%3C/svg%3E"); }
+[data-pattern="grey"]    { --h1: #c3c8cf; --h2: #8a939e; --h3: #39424e; --hs: #eef0f2; --sun-y: 34px; }
+[data-pattern="ridges"]  { --shape: var(--ridge); }
+/* Night posters: each band a clear value step darker than the one above, and a moon for the disc. */
+:root[data-theme="dark"] [data-pattern] { --hs: #ece4cc; }
+:root[data-theme="dark"] [data-pattern="tropic"]  { --h1: #8a4a62; --h2: #1d5f56; --h3: #0f2f2c; }
+:root[data-theme="dark"] [data-pattern="sunset"],
+:root[data-theme="dark"] [data-pattern="island"]  { --h1: #b0662a; --h2: #7a2f22; --h3: #0f2340; }
+:root[data-theme="dark"] [data-pattern="harbour"] { --h1: #3d6c96; --h2: #1d4466; --h3: #0c1f3a; }
+:root[data-theme="dark"] [data-pattern="ridges"]  { --h1: #4a6080; --h2: #4a6080; --h3: #142339;
+  --ridge: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 24' preserveAspectRatio='none'%3E%3Cpath d='M0 10 40 4 90 12 150 2 210 11 260 5 320 13 370 6 400 9V24H0Z' fill='%23324660'/%3E%3Cpath d='M0 18 60 11 120 19 190 9 250 18 310 12 400 17V24H0Z' fill='%2322334c'/%3E%3C/svg%3E"); }
+:root[data-theme="dark"] [data-pattern="grey"]    { --h1: #5a616b; --h2: #353b44; --h3: #1c2128; }
+
+/* Top: day counter and offline state, dyed chips. */
+.top { position: absolute; top: calc(12px + env(safe-area-inset-top)); left: 12px; right: 12px; display: flex; gap: 8px; align-items: center; pointer-events: none; }
+.top > * { pointer-events: auto; }
+.daychip, .offline, .theme { background: var(--ultra); color: var(--on-band); border-radius: 8px; padding: 7px 14px; font-size: 14px; font-weight: 700;
+  box-shadow: 0 4px 14px rgb(var(--shadow) / .22); border: 0; }
+.daychip { font-variant-numeric: tabular-nums; }
+
+#theme .ico path { fill: currentColor; }
+.theme { margin-left: auto; width: 44px; min-height: 44px; padding: 0; display: inline-grid; place-items: center; cursor: pointer; border: 0; }
+.offline { min-height: 44px; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; }
+.offline::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: #f2b134; }
+.offline.saved { background: var(--paper); color: var(--ink-soft); font-weight: 400; cursor: default; }
+.offline.saved::before { background: var(--ok); }
+.offline:disabled { cursor: progress; }
+
+/* Pins: ultramarine dots ringed in paper, receded; today's stay lifts in coral and breathes. */
+.pin { width: 16px; height: 16px; border-radius: 50%; border: 3px solid var(--paper); background: var(--ultra); padding: 0; cursor: pointer;
+  opacity: .7; box-shadow: 0 1px 3px rgb(var(--shadow) / .3); }
+.pin.on { width: 30px; height: 30px; background: var(--coral); opacity: 1; z-index: 1; box-shadow: 0 6px 14px rgb(var(--shadow) / .35); }
+.pin::after { content: ""; position: absolute; inset: -14px; border-radius: 50%; } /* 44px tap target */
+@media (prefers-reduced-motion: no-preference) {
+  .pin.on::before { content: ""; position: absolute; inset: -3px; border-radius: 50%; border: 2px solid var(--coral); animation: bloom 1.6s var(--ease) both; }
+  @keyframes bloom { from { transform: scale(1); opacity: .7; } to { transform: scale(2.6); opacity: 0; } }
+}
+
+/* The sheet: poster paper with a horizon for a head. */
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; max-height: 86vh; display: flex; flex-direction: column;
+  background: var(--paper); border-radius: 16px 16px 0 0; overflow: hidden;
+  box-shadow: 0 -10px 30px rgb(var(--shadow) / .2); padding-bottom: env(safe-area-inset-bottom); }
+.head { touch-action: none; position: relative; color: var(--on-band); padding: 0 18px 10px;
+  --sky: 66px; --horizon: 40px; /* where the sea starts; where the sky's two bands meet */
+  background:
+    linear-gradient(transparent var(--sky), var(--h3) var(--sky)),
+    var(--shape, linear-gradient(transparent, transparent)) 0 calc(var(--sky) - 20px) / 100% 20px no-repeat,
+    radial-gradient(circle at 74% var(--sun-y, var(--sky)), var(--hs) 0 17px, transparent 17.5px),
+    linear-gradient(var(--h1) var(--horizon), var(--h2) var(--horizon));
+}
+.grab { display: block; width: 100%; height: 66px; border: 0; background: none; cursor: grab; touch-action: none; position: relative; }
+.grab::before { content: ""; position: absolute; left: 50%; top: 8px; width: 40px; height: 4px; margin-left: -20px; border-radius: 4px; background: var(--h3); opacity: .55; }
+.when { padding-top: 9px; display: flex; justify-content: space-between; align-items: baseline; gap: 12px; font-size: 14px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
+.when .region { color: var(--on-band-soft); text-align: right; }
+#card { overflow-y: auto; touch-action: pan-y; padding: 16px 18px 4px; overscroll-behavior: contain; scrollbar-color: var(--rule) transparent; }
+.dtitle { font-weight: 700; font-size: clamp(25px, 7vw, 32px); line-height: 1.1; margin: 0 0 12px; text-wrap: balance; letter-spacing: -.015em; }
+.brief { margin: 0 0 14px; font-size: 15px; line-height: 1.5; color: var(--ink-soft); max-width: 60ch; }
+.summary { font-size: 16px; display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
+.summary .lab { font-size: 12px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-soft); }
+.next { margin-top: 14px; display: flex; gap: 14px; align-items: baseline; background: var(--next-bg, var(--sun-wash)); color: var(--next-fg, inherit); border-radius: 8px; padding: 10px 14px; }
+.next .time { font-size: 26px; line-height: 1; color: var(--next-fg, var(--sun-ink)); }
+.time { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--sun-ink); font-size: 18px; }
+.soft { color: var(--ink-soft); }
+.gap { color: var(--gap); font-weight: 500; }
+
+/* Expanded detail unfurls downward. */
+.more { display: grid; grid-template-rows: 0fr; }
+.more > div { overflow: hidden; min-height: 0; clip-path: inset(0 0 100% 0); }
+.sheet.open .more { grid-template-rows: 1fr; }
+.sheet.open .more > div { clip-path: inset(0); }
+.sec { border-top: 1px dashed var(--rule); padding-top: 12px; margin-top: 16px; }
+.sec h3 { margin: 0 0 8px; font-size: 12px; font-weight: 500; color: var(--label); letter-spacing: .12em; text-transform: uppercase; }
+.maps { color: var(--label); font-weight: 500; text-underline-offset: 3px; display: inline-flex; gap: 4px; min-height: 44px; align-items: center; }
+.tl { display: grid; grid-template-columns: 52px 1fr; gap: 8px 12px; font-size: 15px; }
+.tl .t { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--sun-ink); }
+.meals { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; font-size: 15px; }
+.meals > span:nth-child(odd) { color: var(--ink-soft); }
+.flag { font-size: 14px; background: var(--ultra-wash); border-radius: 8px; padding: 8px 12px; margin-top: 6px; }
+.flight b { font-size: 17px; }
+.booking { margin-top: 12px; }
+
+/* Day navigation. */
+.nav { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 10px 14px 12px; border-top: 1px solid var(--rule); }
+.ico { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+.toggle { position: absolute; top: 0; right: 4px; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: none; color: var(--h3); cursor: pointer; }
+.btn { display: inline-flex; align-items: center; gap: 4px; border: 0; border-radius: 10px; min-height: 44px; padding: 0 12px; font-size: 14px; font-weight: 500; background: var(--paper-2); cursor: pointer; white-space: nowrap; font-variant-numeric: tabular-nums; transition: background-color .2s; }
+.btn:hover { background: var(--sun-wash); }
+.btn:active { background: var(--sun-wash); }
+.btn:disabled { opacity: .35; cursor: default; }
+.dots { display: flex; justify-content: center; flex: 1; min-width: 0; }
+.dots button { width: 12px; flex: none; height: 44px; border: 0; padding: 0; background: none; cursor: pointer; position: relative; }
+.dots button::before { content: ""; position: absolute; left: 4px; top: 16px; width: 3px; height: 12px; border-radius: 2px; background: var(--leg, var(--tick)); opacity: .45; }
+.dots button.on::before { height: 22px; top: 11px; width: 4px; opacity: 1; }
+.dots button.newleg { margin-left: 6px; }
+[data-leg="sg"] { --leg: var(--leg-sg); } [data-leg="wa"] { --leg: var(--leg-wa); }
+[data-leg="nsw"] { --leg: var(--leg-nsw); } [data-leg="home"] { --leg: var(--leg-home); }
+
+/* Day change: the new card slides in from the direction of travel. */
+@media (prefers-reduced-motion: no-preference) {
+  .more { transition: grid-template-rows .55s var(--ease); }
+  .sheet { transition: transform .45s var(--ease); }
+  .sheet.dragging { transition: none; }
+  .more > div { transition: clip-path .55s var(--ease); }
+  .pin { transition: width .5s var(--ease), height .5s var(--ease), background-color .4s; }
+  .dots button::before { transition: height .4s var(--ease), top .4s var(--ease), background-color .3s; }
+  #card.enter > * { animation: slide .5s var(--ease) both; }
+  #card.enter[data-dir="-1"] > * { animation-name: slide-back; }
+  .head.enter .when { animation: fade .5s var(--ease) both; }
+  @keyframes slide { from { transform: translateX(28px); opacity: 0; filter: blur(3px); } }
+  @keyframes slide-back { from { transform: translateX(-28px); opacity: 0; filter: blur(3px); } }
+  @keyframes fade { from { opacity: 0; } }
+}
+
+.maplibregl-ctrl-attrib { font-family: var(--font); }
+/* Keep map controls under the sheet; on phones the sheet covers the map's bottom, so the credit moves up. */
+#map { isolation: isolate; }
+@media (max-width: 899px) {
+  .maplibregl-ctrl-bottom-right { top: calc(64px + env(safe-area-inset-top)); bottom: auto; }
+}
+
+@media (min-width: 900px) {
+  #map { right: min(440px, 40vw); }
+  .top { right: calc(min(440px, 40vw) + 12px); }
+  .sheet { left: auto; top: 0; width: min(440px, 40vw); max-height: none; border-radius: 0; box-shadow: -8px 0 30px rgb(var(--shadow) / .12); }
+  .head { --sky: calc(76px + env(safe-area-inset-top)); --horizon: calc(48px + env(safe-area-inset-top)); padding-top: calc(var(--sky) + 14px); }
+  [data-pattern] .head { --sun-y: calc(var(--sky) - 18px); }
+  [data-pattern="sunset"] .head { --sun-y: var(--sky); }
+  .grab, .toggle { display: none; }
+  .when { padding-top: 0; }
+  .more { grid-template-rows: 1fr; }
+  .more > div { clip-path: none; }
+  #card { flex: 1; padding-inline: 24px; }
+  .head, .nav { padding-inline: 24px; }
+}
+.stay-details { margin: 8px 0 2px; align-items: center; }

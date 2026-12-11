@@ -1,0 +1,9 @@
+[
+  { "id": "overview",  "file": "tiles/overview.pmtiles",  "bbox": [100.0, -36.0, 155.0, 4.0],        "minzoom": 0, "maxzoom": 7 },
+  { "id": "singapore", "file": "tiles/singapore.pmtiles", "bbox": [103.80, 1.24, 103.90, 1.32],      "minzoom": 9, "maxzoom": 15 },
+  { "id": "perth",     "file": "tiles/perth.pmtiles",     "bbox": [115.72, -32.08, 115.90, -31.93],  "minzoom": 9, "maxzoom": 15 },
+  { "id": "swan",      "file": "tiles/swan.pmtiles",      "bbox": [115.93, -31.88, 116.06, -31.78],  "minzoom": 9, "maxzoom": 14 },
+  { "id": "rottnest",  "file": "tiles/rottnest.pmtiles",  "bbox": [115.44, -32.03, 115.57, -31.98],  "minzoom": 9, "maxzoom": 15 },
+  { "id": "sydney",    "file": "tiles/sydney.pmtiles",    "bbox": [151.16, -33.95, 151.30, -33.78],  "minzoom": 9, "maxzoom": 15 },
+  { "id": "bluemtns",  "file": "tiles/bluemtns.pmtiles",  "bbox": [150.15, -33.75, 150.35, -33.53],  "minzoom": 9, "maxzoom": 14 }
+]
