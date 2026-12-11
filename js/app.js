@@ -52,10 +52,18 @@ $('next').addEventListener('click', () => go(index + 1, 1));
 tm.onPinTap((stayId) => go(days.findIndex((d) => d.stay === stayId)));
 
 // Keep the current pin visible above the bottom sheet (or beside the side panel).
+let pad = '';
 function padMap() {
   const r = $('sheet').getBoundingClientRect();
   // An open sheet leaves a strip of map above it; keep the pin in that strip.
-  tm.map.setPadding(wide.matches ? { right: 0, bottom: 0 } : { top: 64, bottom: Math.min(r.height, innerHeight - 164) });
+  const p = wide.matches ? { right: 0, bottom: 0 } : { top: 64, bottom: Math.min(r.height, innerHeight - 164) };
+  // setPadding is a jumpTo and cancels a flight in progress, so only when the padding really
+  // changes (every bubbling transitionend lands here), and then resume the flight.
+  if (JSON.stringify(p) === pad) return;
+  pad = JSON.stringify(p);
+  const flying = tm.map.isMoving();
+  tm.map.setPadding(p);
+  if (flying) tm.flyToDay(days[index]);
 }
 
 // Bottom sheet: drag or tap the handle to expand/collapse.
